@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://aramkostostudio.vercel.app/sitemap.xml
+Sitemap: https://aramkostoproduction.vercel.app/sitemap.xml
